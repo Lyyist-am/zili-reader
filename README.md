@@ -52,11 +52,11 @@
 | 平台 | 状态 | 产物 / 入口 |
 | --- | --- | --- |
 | Windows 10/11 x64 | ✅ 已打包并实机验证 | [GitHub Releases](https://github.com/Lyyist-am/zili-reader/releases/latest) 中的 NSIS 安装包；未做代码签名，首次运行可能被 SmartScreen 提示 |
-| Linux x64 | ✅ 可构建，CI 构建 AppImage/deb | 运行 `npm run package:linux`；GitHub Actions 的 `linux-packages` artifact |
-| Android | ✅ 已产出可安装 Debug APK，待真机回归 | [GitHub Releases](https://github.com/Lyyist-am/zili-reader/releases/latest) 或 Actions 的 `android-debug-apk` artifact |
-| iOS | ✅ Xcode 工程与模拟器构建流水线 | 在 macOS 上运行 `npm run ios:sync` 后用 Xcode 打开 `ios/App/App.xcworkspace`；真机分发需要自己的 Apple 开发者签名 |
+| Linux x64 | ✅ GitHub Actions 已构建 AppImage 与 deb；未在 Linux 实机运行 | [GitHub Releases](https://github.com/Lyyist-am/zili-reader/releases/latest) 中的 `Zili-0.1.0-linux-x86_64.AppImage` 与 `Zili-0.1.0-linux-amd64.deb`；本地可运行 `npm run package:linux` |
+| Android | ✅ GitHub Actions 已构建可安装 Debug APK；未在真机/模拟器运行 | [GitHub Releases](https://github.com/Lyyist-am/zili-reader/releases/latest) 中的 `app-debug.apk` 或 Actions 的 `android-debug-apk` artifact |
+| iOS | ✅ GitHub Actions 已在 macOS 上编译 iOS Simulator 产物；未在真机运行 | [GitHub Releases](https://github.com/Lyyist-am/zili-reader/releases/latest) 中的 `Zili-ios-simulator.zip`；也可在 macOS 上 `npm run ios:sync` 后用 Xcode 打开 `ios/App/App.xcworkspace`，真机分发需要自己的 Apple 开发者签名 |
 
-> 各平台的构建流水线定义在 [`.github/workflows/release.yml`](.github/workflows/release.yml)。桌面 Windows 版已通过打包后的 Playwright Electron 冒烟测试（9 项检查，详见 [`docs/e2e-report.json`](docs/e2e-report.json)）。Android APK 为 debug 签名；iOS 模拟器产物不能直接安装到真机。提交 PR 或发版前建议按下方命令在目标平台再跑一遍。
+> 各平台的构建流水线定义在 [`.github/workflows/release.yml`](.github/workflows/release.yml)。[`v0.1.0`](https://github.com/Lyyist-am/zili-reader/releases/tag/v0.1.0) 的四端构建及 Release 发布已在 GitHub Actions 全部通过；CI 在 Ubuntu 与 Windows 上均通过类型检查、31 个单元测试、词库校验和构建。桌面 Windows 版另外通过了打包后的 Playwright Electron 冒烟测试（9 项检查，详见 [`docs/e2e-report.json`](docs/e2e-report.json)）。Android APK 为 debug 签名；iOS 模拟器产物不能直接安装到真机。提交 PR 或发版前建议按下方命令在目标平台再跑一遍。
 
 ## 下载与安装
 
@@ -64,8 +64,8 @@
 
 - **Windows**：`Zili-0.1.0-win-x64.exe`。按向导安装，可选择目录。首次启动会创建桌面与开始菜单快捷方式。
 - **Linux**：`Zili-0.1.0-linux-x86_64.AppImage`（`chmod +x` 后运行）或 `.deb`。AppImage 运行需要 FUSE，若系统没有可加 `--appimage-extract-and-run`。
-- **Android**：`Zili-0.1.0-android-debug.apk`。允许「安装未知来源应用」后安装；这只是测试签名的 Debug 构建，不要用于正式分发。
-- **iOS 模拟器**：`Zili-0.1.0-ios-simulator.zip`（CI artifact）。解压后得到模拟器用 `.app`，不能直接装到 iPhone/iPad；真机需在 Xcode 配置 Team 后编译。
+- **Android**：`app-debug.apk`。允许「安装未知来源应用」后安装；这只是测试签名的 Debug 构建，不要用于正式分发。若安装了旧版本后签名一致即可覆盖安装；不同签名的测试包需先卸载再装。
+- **iOS 模拟器**：`Zili-ios-simulator.zip`。解压后得到模拟器用 `.app`，不能直接装到 iPhone/iPad；真机需在 Xcode 配置 Team 后编译。
 
 没有安装包时，也可以从源码运行（需要 Node.js ≥ 22）：
 
