@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">字里</string>
+    <string name="title_activity_main">字里</string>
+    <string name="package_name">com.zili.reader</string>
+    <string name="custom_url_scheme">com.zili.reader</string>
+    <string name="accessibility_service_label">字里划词</string>
+    <string name="accessibility_service_description">在任意应用中长按选中文字后，把所选文字及所在段落发送到字里，在独立浮层中查看释义与翻译。此服务只读取你主动选中的文字及所在段落，不会保存阅读记录。</string>
+</resources>

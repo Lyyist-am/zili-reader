@@ -1,0 +1,1720 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.12.1",
+  "updatedAt": "2026-12-19",
+  "entries": [
+    {
+      "term": "agent",
+      "aliases": ["AI agent", "real estate agent", "chelating agent"],
+      "language": "en",
+      "brief": "可指 AI 智能体、法律与房产经纪人，也可指化学作用剂、特工或动因。",
+      "tags": ["AI", "法律", "化学", "多义词"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "智能体",
+          "meaning": "在人工智能语境中，指能够感知环境、调用工具并自主规划与执行步骤以完成目标的系统或程序。",
+          "keywords": ["智能体", "大模型", "工具调用", "agent", "llm", "自主规划"],
+          "note": "强调自主规划与行动，不等同于普通聊天机器人；自主程度因系统设计而异。",
+          "example": "The agent can browse the web, call tools and summarize the results."
+        },
+        {
+          "domain": "law",
+          "label": "代理人；经纪人",
+          "meaning": "在法律与商务语境中，指经授权代表委托人或企业实施法律行为、洽谈交易或提供服务的人，包括诉讼代理人、销售代理和房产经纪人等。",
+          "keywords": ["委托代理", "授权", "经纪人", "agent", "商务", "法律"],
+          "note": "代理权限和后果归属取决于法律规定与授权范围，应注意区分代理人与居间人；real estate agent 通常指房产经纪人。",
+          "example": "The real estate agent showed us three apartments before we made an offer."
+        },
+        {
+          "domain": "academic",
+          "label": "试剂；作用剂",
+          "meaning": "在化学与生物化学语境中，指能参与反应、产生特定化学作用或引起某种变化的物质，如螯合剂、氧化剂、还原剂等。",
+          "keywords": ["化学试剂", "螯合剂", "反应", "agent", "作用剂", "配体"],
+          "note": "chemical agent 可泛指化学试剂或化学作用物；chelating agent 指能与金属离子形成稳定络合物的螯合剂，并非“代理”。",
+          "example": "EDTA is a chelating agent that binds metal ions such as calcium."
+        },
+        {
+          "domain": "everyday",
+          "label": "特工；动因",
+          "meaning": "日常语境中可指从事情报或秘密行动的特工，也可指促成某种变化的人、事物或力量。",
+          "keywords": ["特工", "动因", "行动者", "agent", "因素", "作用"],
+          "note": "表示“特工”时多见于影视、小说或情报语境；表示“动因”时接近因素、作用者的意思。",
+          "example": "In the story, she works as a secret agent."
+        }
+      ]
+    },
+    {
+      "term": "prompt",
+      "language": "en",
+      "brief": "可指引导 AI 生成内容的提示词，也可指催促、提醒或戏剧中的提词。",
+      "tags": ["AI", "交互", "多义词"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "提示词",
+          "meaning": "在生成式人工智能语境中，指用户或系统提供给模型的指令、问题、示例或其他输入，用于引导模型产生所需输出。",
+          "keywords": ["提示词", "大模型", "指令", "prompt", "llm", "输入"],
+          "note": "提示词既可以是自然语言，也可以包含示例、模板或结构化数据；其效果受模型与上下文影响。",
+          "example": "A clearer prompt usually leads to a more useful answer."
+        },
+        {
+          "domain": "everyday",
+          "label": "催促；提词",
+          "meaning": "日常语境中可指促使某人行动或发言的提醒、催促，也可指戏剧或演讲中给表演者的台词提示。",
+          "keywords": ["催促", "提醒", "提问", "prompt", "提词", "台词"],
+          "note": "作动词时可表示“促使、导致”，如 prompt a response；作名词时也可指提示符。",
+          "example": "The actor forgot his line and waited for a prompt from the stage manager."
+        }
+      ]
+    },
+    {
+      "term": "token",
+      "language": "en",
+      "brief": "可指模型处理的词元、验证身份的令牌，也可指区块链上的数字代币。",
+      "tags": ["AI", "安全", "加密资产"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "词元",
+          "meaning": "在人工智能与自然语言处理中，指模型处理文本时使用的基本单位；一个词元可能对应单词、子词、标点或字节片段。",
+          "keywords": ["词元", "分词", "大模型", "token", "编码", "上下文"],
+          "note": "不同模型的分词规则不同，同一个词可能被切成不同数量的词元；计费与上下文上限常按词元数计算。",
+          "example": "The context window is measured in tokens."
+        },
+        {
+          "domain": "internet",
+          "label": "身份令牌",
+          "meaning": "在网络身份认证与授权语境中，指系统在登录或授权后签发给客户端的一段数据，用于证明身份或访问特定资源，如会话令牌和访问令牌。",
+          "keywords": ["令牌", "身份认证", "登录", "token", "oauth", "访问权限"],
+          "note": "令牌应妥善保管，泄露后可能被他人冒用；它不等同于用户密码，通常具有有效期和权限范围。",
+          "example": "After login, the app sends an access token with each API request."
+        },
+        {
+          "domain": "finance",
+          "label": "代币",
+          "meaning": "在加密资产与区块链语境中，指基于分布式账本发行和流通的数字资产单位，可用于支付、治理或访问网络服务，其价格通常波动较大。",
+          "keywords": ["代币", "区块链", "加密资产", "token", "智能合约", "通证"],
+          "note": "代币并非法定货币，也不一定代表股权或债权；不同司法辖区对它的法律定性和监管要求不同。",
+          "example": "The project issued a utility token for paying network fees."
+        }
+      ]
+    },
+    {
+      "term": "hallucination",
+      "language": "en",
+      "brief": "人工智能领域指模型一本正经地生成不实内容；医学上指没有相应外部刺激的知觉体验。",
+      "tags": ["AI", "医学", "多义词"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "幻觉",
+          "meaning": "在人工智能语境中，指模型生成看似流畅合理，却与事实、来源或给定输入不符的内容，包括编造事实、引文或事件。",
+          "keywords": ["大模型", "生成内容", "事实错误", "hallucination", "llm", "虚构"],
+          "note": "这是对生成内容可靠性的描述，并非模型像人一样产生了主观知觉；可通过检索、引用核验等方式降低风险。",
+          "example": "The tool reduced hallucinations by grounding answers in retrieved sources."
+        },
+        {
+          "domain": "medicine",
+          "label": "幻觉",
+          "meaning": "在精神病学与医学中，指在没有相应外部刺激时产生的知觉体验，可涉及听觉、视觉、触觉等，可见于多种精神或神经系统疾病及物质影响。",
+          "keywords": ["精神病学", "知觉", "幻听", "hallucination", "症状", "意识"],
+          "note": "幻觉是一种症状而非独立疾病，需由专业人员结合病史和检查判断原因。",
+          "example": "Hearing voices that others cannot hear may be described as an auditory hallucination."
+        }
+      ]
+    },
+    {
+      "term": "transformer",
+      "language": "en",
+      "brief": "人工智能中指一种神经网络架构；电力与工程语境中通常指改变电压的变压器。",
+      "tags": ["AI", "电力", "多义词"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "Transformer",
+          "meaning": "人工智能中，指一种以自注意力机制为核心的神经网络架构，由 2017 年论文《Attention Is All You Need》提出，后来广泛用于大语言模型等领域。",
+          "keywords": ["自注意力", "神经网络", "大语言模型", "transformer", "注意力机制", "编码器"],
+          "note": "中文常称“Transformer 架构”，与电力设备“变压器”的英文拼写相同，但并非同一概念。",
+          "example": "Modern large language models are largely built on the Transformer architecture."
+        },
+        {
+          "domain": "tech",
+          "label": "变压器",
+          "meaning": "电力与电气工程中，指利用电磁感应改变交流电压、电流或阻抗的静态电气设备，广泛用于输配电和电子电路中。",
+          "keywords": ["电力", "电压", "电磁感应", "transformer", "输配电", "电气设备"],
+          "note": "按用途可分为升压变压器、降压变压器、隔离变压器等，与人工智能架构无关。",
+          "example": "A step-down transformer lowers the voltage before power reaches the device."
+        }
+      ]
+    },
+    {
+      "term": "inference",
+      "language": "en",
+      "brief": "人工智能中指模型用训练好的参数计算输出；逻辑学中则指从前提推出结论。",
+      "tags": ["AI", "逻辑", "模型部署"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "推理",
+          "meaning": "人工智能工程语境中，指模型在训练完成后根据输入进行前向计算，从而生成预测、文本或其他结果的过程。",
+          "keywords": ["模型部署", "前向计算", "预测", "inference", "大模型", "生成"],
+          "note": "这里的“推理”强调模型调用时的计算阶段，不等同于人类式的逻辑推理能力；在推理模型语境中还需区分 reasoning 一词。",
+          "example": "Latency during inference depends on model size and hardware."
+        },
+        {
+          "domain": "academic",
+          "label": "推论；推断",
+          "meaning": "在逻辑学与学术语境中，指根据已知前提、证据或观察推出结论的思维过程，也可指推导出的结论。",
+          "keywords": ["逻辑", "前提", "结论", "inference", "论证", "推断"],
+          "note": "推论有有效与无效、可靠与不可靠之分，结论是否成立取决于前提的真实性与推理形式。",
+          "example": "From the drop in demand, they drew the inference that prices would fall."
+        }
+      ]
+    },
+    {
+      "term": "alignment",
+      "language": "en",
+      "brief": "AI 中指让系统目标与人类意图保持一致；机械或排版中指位置、角度与基准的校准。",
+      "tags": ["AI", "安全", "多义词"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "对齐",
+          "meaning": "人工智能安全与治理语境中，指让模型或智能体的目标、行为和输出尽量符合人类意图、价值偏好与安全要求的研究和实践。",
+          "keywords": ["大模型", "人类反馈", "安全", "alignment", "对齐", "偏好"],
+          "note": "对齐并非一次性完成的属性，也没有公认的单一标准；技术方法、价值分歧与治理规则都会影响其效果。",
+          "example": "Alignment research studies how to make models helpful, honest and harmless."
+        },
+        {
+          "domain": "tech",
+          "label": "校准；对齐",
+          "meaning": "机械、制造或排版语境中，调整部件、图层或版式，使其位置、角度、边缘或基线符合规定基准和要求。",
+          "keywords": ["机械", "校准", "排版", "alignment", "定位", "基准"],
+          "note": "不同行业的具体标准不同，如机械装配中的同轴度校准、排版中的左对齐与居中对齐。",
+          "example": "The printer automatically checks the alignment of each page before printing."
+        }
+      ]
+    },
+    {
+      "term": "embedding",
+      "language": "en",
+      "aliases": ["embeddings"],
+      "brief": "AI 中指将对象映射为向量的表示方法；计算语境中也指把组件或内容内嵌到宿主中。",
+      "tags": ["AI", "表示学习", "检索"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "嵌入",
+          "meaning": "人工智能与表示学习中，指把文本、图像等对象映射为稠密向量的方法或得到的向量表示，使语义或特征相近的对象在向量空间中距离较近。",
+          "keywords": ["向量", "表示学习", "语义相似度", "embedding", "检索", "特征"],
+          "note": "嵌入的维度和语义结构取决于训练数据与模型，常用于语义检索、聚类、推荐和分类。",
+          "example": "The system stores each document as an embedding for semantic search."
+        },
+        {
+          "domain": "tech",
+          "label": "内嵌；嵌入",
+          "meaning": "计算机与技术文档语境中，指把代码、媒体、数据或某个组件放入宿主系统、网页或文档中，使其随宿主一起运行、显示或处理。",
+          "keywords": ["内嵌", "代码", "组件", "embedding", "文档", "集成"],
+          "note": "英语 embedding 作此义时多强调“嵌入动作或嵌入关系”，不同于机器学习中的向量表示。",
+          "example": "The developer is embedding a map into the registration page."
+        }
+      ]
+    },
+    {
+      "term": "fine-tuning",
+      "language": "en",
+      "aliases": ["fine tuning", "finetuning"],
+      "brief": "机器学习中指在预训练模型上继续训练以适配任务；日常中指对安排或表达作小幅调整。",
+      "tags": ["AI", "模型训练", "多义词"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "微调",
+          "meaning": "机器学习中，指在已经预训练的模型基础上，使用特定领域或任务的数据继续训练，以调整模型行为、适配任务或提升特定表现的方法。",
+          "keywords": ["预训练", "迁移学习", "训练数据", "fine-tuning", "微调", "大模型"],
+          "note": "与从头训练不同，微调通常计算成本较低，但仍需关注数据质量、过拟合与灾难性遗忘；参数高效微调只更新少量参数。",
+          "example": "They fine-tuned the model on thousands of customer support conversations."
+        },
+        {
+          "domain": "everyday",
+          "label": "微调；细调",
+          "meaning": "日常语境中，指对计划、措辞、设备或安排作小幅调整，使整体效果更合适。",
+          "keywords": ["微调", "调整", "优化", "fine-tuning", "细节", "安排"],
+          "note": "作一般用语时通常不带连字符或以 fine tuning 出现，具体指什么调整要看搭配对象。",
+          "example": "A little fine-tuning of the schedule kept everyone happy."
+        }
+      ]
+    },
+    {
+      "term": "context window",
+      "language": "en",
+      "aliases": ["context length"],
+      "brief": "大语言模型单次调用能够处理的词元总数上限，输入、历史与生成内容都占用额度。",
+      "tags": ["AI", "大模型"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "上下文窗口",
+          "meaning": "大语言模型单次调用中能够处理的词元总数上限，输入提示、对话历史与生成内容都占用这一额度。",
+          "keywords": ["上下文长度", "词元", "大模型", "context window", "长文本", "记忆"],
+          "note": "超出窗口的内容可能被截断、压缩或通过检索另行提供；窗口大小不等同于模型能可靠理解全部内容。",
+          "example": "A larger context window lets the model consider more of the document at once."
+        }
+      ]
+    },
+    {
+      "term": "RAG",
+      "language": "en",
+      "aliases": ["retrieval-augmented generation", "retrieval augmented generation", "检索增强生成"],
+      "brief": "先检索外部资料、再将相关内容交给生成模型作答的架构，常用于知识问答。",
+      "tags": ["AI", "检索", "架构"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "检索增强生成",
+          "meaning": "人工智能中，指先根据输入从外部知识库检索相关内容，再将检索结果与问题一并提供给生成模型，以改善回答的事实性、时效性或可追溯性的架构。",
+          "keywords": ["检索", "向量数据库", "大模型", "rag", "外部知识", "生成"],
+          "note": "检索增强生成可以补充模型参数中未包含或已过时的知识，但效果取决于检索质量与模型对证据的使用，不能完全消除幻觉。",
+          "example": "The RAG pipeline retrieves relevant passages before the model writes an answer."
+        }
+      ]
+    },
+    {
+      "term": "benchmark",
+      "language": "en",
+      "brief": "常用于评测模型或系统性能的基准测试；金融中指衡量投资表现的参照基准。",
+      "tags": ["AI", "评测", "投资"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "基准测试",
+          "meaning": "人工智能与计算机评测中，指用统一的测试集、任务、评分指标和流程比较模型或系统表现的方法，也可指具体的测试套件或数据集。",
+          "keywords": ["评测", "测试集", "指标", "benchmark", "大模型", "性能比较"],
+          "note": "榜单结果受数据污染、提示方式、评测配置等因素影响，应结合任务场景解读，不宜把单一基准当作品质定论。",
+          "example": "The model tops several coding benchmarks but still makes simple mistakes."
+        },
+        {
+          "domain": "finance",
+          "label": "基准",
+          "meaning": "金融投资中，指用来衡量投资组合、基金或投资策略业绩表现的参照标准，如市场指数或同类资产的平均表现。",
+          "keywords": ["投资", "业绩比较", "指数", "benchmark", "基金", "参照"],
+          "note": "基准应与投资范围和风格匹配；跑赢基准并不必然代表承担的风险更低。",
+          "example": "The fund measures its performance against a broad market benchmark."
+        }
+      ]
+    },
+    {
+      "term": "guardrails",
+      "language": "en",
+      "aliases": ["guardrail"],
+      "brief": "AI 应用中指限制模型输入输出的安全机制；日常或交通语境中指防护栏。",
+      "tags": ["AI", "安全", "交通"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "安全护栏",
+          "meaning": "人工智能应用中，指围绕模型输入、输出和工具调用设置的限制、过滤、检测与干预机制，用于降低有害输出、越权操作或数据泄露等风险。",
+          "keywords": ["安全策略", "内容过滤", "风险控制", "guardrails", "大模型", "审核"],
+          "note": "安全护栏既包括规则和分类器，也包括权限、人工审核等系统性措施，不能保证完全消除风险。",
+          "example": "The platform added guardrails to block unsafe requests and protect private data."
+        },
+        {
+          "domain": "everyday",
+          "label": "防护栏；护栏",
+          "meaning": "在道路、桥梁或游乐设施等场景中，指设置在边缘或危险区域、用于防止跌落、越界或减轻碰撞后果的栏杆或护栏。",
+          "keywords": ["道路", "交通设施", "防护栏", "guardrails", "安全", "边界"],
+          "note": "英语 guardrail 多为可数名词；引申到管理与技术中时，常比喻为防止越界而设置的约束。",
+          "example": "New guardrails were installed along the mountain road."
+        }
+      ]
+    },
+    {
+      "term": "prompt injection",
+      "language": "en",
+      "aliases": ["提示词注入"],
+      "brief": "把恶意指令藏进模型可读内容，诱导其偏离原定任务或泄露信息的安全攻击。",
+      "tags": ["AI", "安全"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "提示词注入",
+          "meaning": "人工智能安全中，指把指令伪装或藏入用户输入、网页、文档等模型可读内容，诱导模型覆盖原有指令、偏离任务或泄露信息的攻击方式。",
+          "keywords": ["模型安全", "越狱", "间接注入", "prompt injection", "指令", "攻击"],
+          "note": "直接注入出现在用户输入中，间接注入则来自模型读取的外部内容；它利用的是模型对指令与数据边界的处理缺陷，不等同于普通越狱。",
+          "example": "Indirect prompt injection can hide malicious instructions inside a webpage the assistant is asked to summarize."
+        }
+      ]
+    },
+    {
+      "term": "sandbox",
+      "language": "en",
+      "brief": "网络安全中指隔离运行程序的受控环境；日常和儿童游戏语境中指装满沙子的沙坑。",
+      "tags": ["安全", "开发", "日常"],
+      "senses": [
+        {
+          "domain": "tech",
+          "label": "沙盒；沙箱",
+          "meaning": "在计算机安全与软件工程中，指一套受控隔离的运行环境，程序可在其中执行、测试或分析，而其对宿主系统、网络和数据的访问受到限制。",
+          "keywords": ["隔离", "安全测试", "容器", "sandbox", "网络安全", "沙箱"],
+          "note": "沙盒可用于恶意软件分析、漏洞利用测试和不可信代码执行，但隔离强度取决于具体实现，并非绝对安全。",
+          "example": "The antivirus runs suspicious files inside a sandbox before classifying them."
+        },
+        {
+          "domain": "everyday",
+          "label": "沙坑",
+          "meaning": "儿童游乐场或庭院中装满细沙的浅坑，供儿童挖沙、堆沙堡和进行感官游戏；美式英语常称 sandbox。",
+          "keywords": ["儿童", "游乐场", "沙坑", "sandbox", "游戏", "沙堡"],
+          "note": "在英式英语中，儿童沙坑常称 sandpit；在技术语境中 sandbox 则多指隔离环境。",
+          "example": "The children built a castle in the sandbox."
+        }
+      ]
+    },
+    {
+      "term": "vibe coding",
+      "language": "en",
+      "aliases": ["vibe-coding"],
+      "brief": "凭自然语言描述需求、让大模型生成和修改代码的编程方式，2025 年由卡帕西提出并引发讨论。",
+      "tags": ["AI", "编程", "热词"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "氛围编程",
+          "meaning": "一种以大模型为中心的编程方式：开发者用自然语言描述需求，让 AI 生成或修改代码，主要根据运行结果和直觉反复迭代；该词由安德烈·卡帕西在 2025 年提出并流行。",
+          "keywords": ["大模型", "代码生成", "自然语言", "vibe coding", "编程", "原型"],
+          "note": "适合原型、个人项目或探索性开发；用于生产系统时仍需人类审查、测试、版本管理与安全评估，不能把“能运行”当作正确性证明。",
+          "example": "He built the weekend prototype through vibe coding, describing each feature in plain English."
+        }
+      ]
+    },
+    {
+      "term": "ai slop",
+      "language": "en",
+      "aliases": ["AI slop", "ai-generated slop"],
+      "brief": "网络批评用语，指生成式 AI 批量产出的低质、同质化或缺乏核实的内容。",
+      "tags": ["AI", "网络文化", "内容质量"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "AI 垃圾内容",
+          "meaning": "网络语境中，指被认为由生成式 AI 低成本批量产出、质量低下、同质化或缺乏核实的内容，常带有贬义，如套路化文案、配图或视频。",
+          "keywords": ["生成式人工智能", "低质内容", "批量生产", "ai slop", "同质化", "流量"],
+          "note": "这是评价性标签，涉及质量、原创性和欺骗性等争议；讨论时应指向具体问题，不宜把所有 AI 辅助创作一概而论。",
+          "example": "The feed was flooded with ai slop: repetitive captions and inaccurate illustrations."
+        }
+      ]
+    },
+    {
+      "term": "model collapse",
+      "language": "en",
+      "brief": "生成模型反复用自身或同类模型产出的数据训练，导致多样性下降、性能退化的现象。",
+      "tags": ["AI", "训练数据"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "模型崩溃",
+          "meaning": "生成模型在训练中反复使用自身或其他模型生成的合成数据，导致数据分布尾部信息丢失、样本多样性下降，最终使模型性能或泛化能力退化的现象。",
+          "keywords": ["合成数据", "数据污染", "生成模型", "model collapse", "模型退化", "训练"],
+          "note": "现有研究多在特定实验设定下观察该现象，现实中的数据清洗、真实数据混入和模型设计会改变其严重程度，不应理解为一切合成数据都会导致崩溃。",
+          "example": "The study showed that training successive models mainly on their own outputs can lead to model collapse."
+        }
+      ]
+    },
+    {
+      "term": "world model",
+      "language": "en",
+      "aliases": ["world models"],
+      "brief": "人工智能中对环境状态与变化规律进行建模、可用于预测和规划的表示或模型。",
+      "tags": ["AI", "强化学习", "认知"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "世界模型",
+          "meaning": "人工智能中，指系统对环境中的实体、状态、因果关系及动态规律所形成的内部表示或可计算模型，可用于预测后果、仿真和规划行动。",
+          "keywords": ["环境表示", "预测", "强化学习", "world model", "人工智能", "规划"],
+          "note": "世界模型既可能由学习得到，也可能由人工规则构建；其预测准确性与覆盖范围有限，不等于系统真正理解了现实世界。",
+          "example": "A robot can use a learned world model to predict how its actions will change the scene."
+        }
+      ]
+    },
+    {
+      "term": "consideration",
+      "language": "en",
+      "brief": "英美合同法中指换取对方允诺的“对价”；日常语境中指考虑、斟酌或体谅。",
+      "tags": ["法律", "日常", "多义词"],
+      "senses": [
+        {
+          "domain": "law",
+          "label": "对价",
+          "meaning": "英美合同法中，指一方为换取对方允诺而提供的具有法律价值的利益、行为或承诺；缺少对价的简单允诺通常不具强制执行力，但存在例外。",
+          "keywords": ["合同法", "英美法", "允诺", "consideration", "对价", "交易"],
+          "note": "对价不同于大陆法系常用的“等价有偿”概念，也不要求交换在市场上绝对等值；具体规则因法域而异。",
+          "example": "The court found that the buyer's deposit provided consideration for the seller's promise."
+        },
+        {
+          "domain": "everyday",
+          "label": "考虑；体谅",
+          "meaning": "日常语境中，指对事情、他人感受或行为后果的斟酌与顾及，也可表示体贴、尊重。",
+          "keywords": ["斟酌", "顾及", "体谅", "consideration", "决定", "思考"],
+          "note": "常与 take into consideration、show consideration for 等搭配，表示“把……纳入考虑”或“体谅……”。",
+          "example": "Please take the timing of the meeting into consideration."
+        }
+      ]
+    },
+    {
+      "term": "discovery",
+      "language": "en",
+      "brief": "法律程序中常指审前证据开示；科学与学术语境中指获得此前未知的现象、规律或事实。",
+      "tags": ["法律", "科研", "多义词"],
+      "senses": [
+        {
+          "domain": "law",
+          "label": "证据开示",
+          "meaning": "在诉讼审前程序中，一方当事人依法要求对方提供、查阅或交换与案件有关的信息和证据的程序；具体范围与规则因法域而异。",
+          "keywords": ["诉讼", "审前程序", "证据", "discovery", "开示", "取证"],
+          "note": "美国民事诉讼中的 discovery 范围较广，可包括书面质询、文件提交和证人录取等；不能简单等同于中国民事诉讼中的某一项制度。",
+          "example": "During discovery, the plaintiff requested emails and internal reports from the company."
+        },
+        {
+          "domain": "academic",
+          "label": "科学发现",
+          "meaning": "通过观察、实验、理论推导或计算等手段获得此前未知的自然规律、现象、方法或事实，也可指这一过程及其被确认的新知识。",
+          "keywords": ["科研", "新知识", "实验", "discovery", "观察", "假说"],
+          "note": "科学发现通常需要可重复的证据与同行审视，与日常所说的偶然“发现某物”在严格程度上不同。",
+          "example": "The discovery of penicillin transformed medicine."
+        }
+      ]
+    },
+    {
+      "term": "leverage",
+      "language": "en",
+      "brief": "金融中指借入资金等放大投资敞口的杠杆；广义指利用资源或施加影响的能力。",
+      "tags": ["金融", "职场", "多义词"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "杠杆",
+          "meaning": "金融中，指通过借入资金、使用保证金或衍生工具等方式放大投资敞口和潜在收益的做法；同时也会放大亏损风险。",
+          "keywords": ["借贷", "保证金", "放大收益", "leverage", "财务风险", "投资"],
+          "note": "个人或企业也可能因已有负债而被动具有杠杆；衡量时常用资产负债率、净负债与收益等指标。",
+          "example": "High leverage amplified the fund's gains during the rally, and its losses when prices fell."
+        },
+        {
+          "domain": "everyday",
+          "label": "利用；影响力",
+          "meaning": "广义语境中，可指利用已有资源、信息或优势以获得更大效果，也可指由此形成的影响力或谈判筹码。",
+          "keywords": ["优势", "资源", "影响力", "leverage", "策略", "利用"],
+          "note": "商务与职场中常作动词，如 leverage expertise，意为“借助或发挥专长”，属于较正式的表达。",
+          "example": "The team leveraged its local network to launch the campaign quickly."
+        }
+      ]
+    },
+    {
+      "term": "hedging",
+      "language": "en",
+      "brief": "金融中指为降低不利价格变动损失而进行的对冲；语言和学术写作中指弱化断言的表达策略。",
+      "tags": ["金融", "语言学", "多义词"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "对冲",
+          "meaning": "金融风险管理中，指为降低价格、利率、汇率等不利变动带来的损失，而建立方向相反的头寸或使用期权、期货等衍生工具的操作。",
+          "keywords": ["风险管理", "衍生品", "套期保值", "hedging", "期货", "避险"],
+          "note": "对冲旨在降低风险而非保证盈利，仍存在基差风险、流动性风险和操作成本；套期保值是常见目的之一。",
+          "example": "The airline uses fuel futures as a hedging strategy against rising oil prices."
+        },
+        {
+          "domain": "academic",
+          "label": "模糊限制语",
+          "meaning": "在语用学、学术写作与修辞中，指使用“可能”“似乎”“据研究”等词语或句式来弱化断言强度、保留余地或避免过度承诺的表达策略。",
+          "keywords": ["语用学", "模糊限制", "委婉", "hedging", "学术写作", "免责"],
+          "note": "hedging 不等于刻意欺骗；它有助于表达不确定性、表示礼貌或为后续修正留出空间，但过度使用会削弱论证力度。",
+          "example": "The author used hedging language such as 'may suggest' to avoid overstating the result."
+        }
+      ]
+    },
+    {
+      "term": "liability",
+      "language": "en",
+      "aliases": ["liabilities"],
+      "brief": "法律上指主体因侵权、违约等应承担的不利后果；会计中指向债权人承担的经济义务。",
+      "tags": ["法律", "会计", "多义词"],
+      "senses": [
+        {
+          "domain": "law",
+          "label": "法律责任",
+          "meaning": "法律语境中，指民事主体因侵权、违约或其他法定事由而依法应承担的不利后果，常见形式包括赔偿损失、返还财产、停止侵害等。",
+          "keywords": ["侵权", "违约", "赔偿", "liability", "民事责任", "法定责任"],
+          "note": "刑事责任与行政责任属于不同责任类型；具体责任成立需考察构成要件、抗辩事由和责任范围。",
+          "example": "The manufacturer denied liability for the defective product."
+        },
+        {
+          "domain": "finance",
+          "label": "负债",
+          "meaning": "会计与财务中，指企业因过去的交易或事项形成、预期会导致经济利益流出企业的现时义务，如短期借款、应付账款和应付债券。",
+          "keywords": ["会计", "债务", "资产负债表", "liability", "现时义务", "应付账款"],
+          "note": "负债不等于亏损；按偿还期限可分为流动负债和非流动负债，应在资产负债表及相关附注中列示。",
+          "example": "The company reported higher total liabilities after issuing new bonds."
+        }
+      ]
+    },
+    {
+      "term": "protocol",
+      "language": "en",
+      "brief": "网络通信中指共同遵守的交互规则；医学与科研中指规范化的方案或流程。",
+      "tags": ["网络", "医学", "多义词"],
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "网络协议",
+          "meaning": "计算机网络中，为让不同设备交换数据而共同遵守的规则集合，通常规定消息格式、通信步骤、寻址方式和错误处理，如 HTTP、TCP。",
+          "keywords": ["网络通信", "规则", "数据包", "protocol", "http", "tcp"],
+          "note": "协议需要通信双方或多方共同实现；HTTP 与 TCP 分处应用层和传输层，不能混称为同一种协议。",
+          "example": "The client and server follow the same protocol to exchange messages."
+        },
+        {
+          "domain": "medicine",
+          "label": "医学方案",
+          "meaning": "医学与科研语境中，指对研究目的、对象、干预措施、流程、剂量和评估指标等作出的规范化安排，常见于临床试验方案，也可指标准诊疗流程。",
+          "keywords": ["临床试验", "医学研究", "标准流程", "protocol", "诊疗", "研究方案"],
+          "note": "临床研究方案通常需经伦理审查和监管备案；不同研究和机构的方案不能随意混用或自行更改。",
+          "example": "The hospital followed a standard treatment protocol for the infection."
+        }
+      ]
+    },
+    {
+      "term": "indication",
+      "language": "en",
+      "aliases": ["indications"],
+      "brief": "医学中指药物或疗法适用的病症或状况；日常语境中指表明某种情况的迹象或提示。",
+      "tags": ["医学", "日常", "多义词"],
+      "senses": [
+        {
+          "domain": "medicine",
+          "label": "适应症",
+          "meaning": "医学语境中，指药物、器械或疗法经评估可用于预防、诊断或治疗的疾病、症状或患者状况，通常载于药品说明书等监管文件中。",
+          "keywords": ["临床医学", "药物", "治疗", "indication", "适应症", "诊疗"],
+          "note": "药品获批的适应症有明确限定，超适应症用药属于专业医疗判断，并不意味着该用途已获批准或已有充分证据。",
+          "example": "The drug's approved indication is the treatment of a rare form of leukemia."
+        },
+        {
+          "domain": "everyday",
+          "label": "迹象；提示",
+          "meaning": "日常或分析语境中，指表明某种情况可能存在、正在发生或需要关注的外部线索、征候或提示。",
+          "keywords": ["迹象", "征兆", "线索", "indication", "表明", "证据"],
+          "note": "迹象只是推断依据，并非结论本身；在医学或统计语境中，应结合其他证据判断其意义。",
+          "example": "There are indications that consumer demand is beginning to recover."
+        }
+      ]
+    },
+    {
+      "term": "rizz",
+      "language": "en",
+      "brief": "英语网络俚语，多指吸引或追求他人的魅力与搭讪技巧，通常被视为 charisma 的缩略变体。",
+      "tags": ["网络热词", "英语俚语"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "魅力；搭讪技巧",
+          "meaning": "源自互联网的英语俚语，通常被认为是 charisma 的缩略变体，多用于非正式场合，指吸引、搭讪或追求他人的个人魅力与技巧，常带轻松调侃意味。",
+          "keywords": ["英语俚语", "魅力", "搭讪", "rizz", "网络流行语", "调情"],
+          "note": "主要作不可数名词，也可作动词表示“用魅力吸引”；语气随语境可从夸赞变为反讽，正式场合一般不使用。",
+          "example": "He tried to use rizz to start a conversation with her."
+        }
+      ]
+    },
+    {
+      "term": "delulu",
+      "language": "en",
+      "brief": "英语网络俚语，源自 delusional，常自嘲地形容不切实际的期待、迷恋或过度自信。",
+      "tags": ["网络热词", "英语俚语"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "妄想式幻想",
+          "meaning": "英语网络俚语，是 delusional 的缩短形式，常用于自嘲或调侃，形容不切实际的期待、迷恋、过度自信或脱离现实的想象，如“delulu is the solulu”等说法。",
+          "keywords": ["英语俚语", "delusional", "不切实际", "delulu", "自嘲", "网络流行语"],
+          "note": "它是俚语用法，不是临床诊断，不应用来嘲讽或污名化精神疾病患者；正式语境宜说明其戏谑色彩。",
+          "example": "She's a little delulu about winning the lottery, but it's fun to dream."
+        }
+      ]
+    },
+    {
+      "term": "sus",
+      "language": "en",
+      "brief": "英语网络俚语，suspicious 的缩略，意为可疑；因游戏《Among Us》而广泛流行。",
+      "tags": ["网络热词", "英语俚语", "游戏"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "可疑的",
+          "meaning": "英语网络俚语，是 suspicious 或 suspect 的缩略，形容某人或某事可疑、不对劲或令人起疑；其广泛流行与游戏《Among Us》中判断“内鬼”的用法密切相关。",
+          "keywords": ["英语俚语", "suspicious", "可疑", "sus", "among us", "网络流行语"],
+          "note": "多用于非正式口语和弹幕、聊天中，可独立成句；常见搭配有“that's sus”“acting sus”，正式写作中应使用 suspicious。",
+          "example": "He was acting sus when the teacher asked where the cookies went."
+        }
+      ]
+    },
+    {
+      "term": "no cap",
+      "language": "en",
+      "brief": "源自非裔美国人英语俚语，意为“没骗你、绝不夸张”，常用于强调所言属实，经社交媒体广泛传播。",
+      "tags": ["网络热词", "英语俚语"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "没说谎；不夸张",
+          "meaning": "源自非裔美国人英语（AAVE）的英语俚语，cap 在此有说谎、吹牛或夸张之意，no cap 表示“说的是实话、没有夸张”，经社交媒体传播后成为常见强调语。",
+          "keywords": ["英语俚语", "aave", "说实话", "no cap", "不夸张", "网络流行语"],
+          "note": "常置于句末或句中作强调，如“That was amazing, no cap”；属于非正式表达，在正式写作中可换成 honestly 或 without exaggeration。",
+          "example": "That concert was incredible, no cap."
+        }
+      ]
+    },
+    {
+      "term": "slay",
+      "language": "en",
+      "brief": "英语网络俚语，原意为“杀死”，现多用于夸赞某人表现出色、造型惊艳或气场强大。",
+      "tags": ["网络热词", "英语俚语"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "惊艳全场；太绝了",
+          "meaning": "英语网络俚语，原意为“杀死”，其夸赞义与黑人及 LGBTQ+ 群体、变装和舞厅文化的俚语用法有关，现常表示某人表现极为出色、造型惊艳或征服全场，也可作感叹语。",
+          "keywords": ["英语俚语", "夸赞", "惊艳", "slay", "酷儿文化", "网络流行语"],
+          "note": "常带夸张、戏谑或应援色彩，一般不是字面意义上的暴力威胁；使用时应注意与正式语体的区别。",
+          "example": "She slayed that presentation with her confident delivery."
+        }
+      ]
+    },
+    {
+      "term": "brainrot",
+      "language": "en",
+      "aliases": ["brain rot"],
+      "brief": "网络用语，指被低质、重复、碎片化的网络内容侵蚀专注力与思考能力的现象，多用于自嘲。",
+      "tags": ["网络热词", "英语俚语", "网络文化"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "脑腐；精神侵蚀",
+          "meaning": "网络用语，用来形容被低质、重复、碎片化或博眼球的网络内容包围后，注意力、耐心或思考能力似乎被侵蚀的状态；也指这类内容本身，常带夸张和自嘲。",
+          "keywords": ["网络用语", "碎片化内容", "brain rot", "brainrot", "专注力", "自嘲"],
+          "note": "brain rot 曾被评为牛津年度词汇（2024）；该词属于评价性和夸张性表达，不宜把所有娱乐内容一概视为“脑腐”。",
+          "example": "I spent the weekend scrolling through endless brainrot videos."
+        }
+      ]
+    },
+    {
+      "term": "ghosting",
+      "language": "en",
+      "brief": "网络社交中指不解释便突然停止联系；显示技术中指运动画面边缘残留上一帧影像的拖影。",
+      "tags": ["网络热词", "英语俚语", "显示技术"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "突然失联",
+          "meaning": "在约会、交友或一般社交语境中，指一方未经解释便突然停止回复消息和联系，实际上中止关系的做法；得名于像幽灵一样突然消失。",
+          "keywords": ["网络社交", "突然失联", "已读不回", "ghosting", "约会", "冷处理"],
+          "note": "常带负面评价，可能给被断联者带来困惑和伤害；某些工作招聘场景也用 ghosting 指用人单位不再回复候选人。",
+          "example": "After three dates, he stopped replying—she was tired of being ghosted."
+        },
+        {
+          "domain": "tech",
+          "label": "拖影",
+          "meaning": "显示技术中，指屏幕上的运动物体边缘残留前一帧或前几帧影像的现象，通常与像素响应时间、刷新率或信号处理等因素有关。",
+          "keywords": ["显示器", "响应时间", "拖影", "ghosting", "画面残影", "显示技术"],
+          "note": "这里的 ghosting 描述显示伪影，与社交俚语“玩消失”同形异义；降低拖影常需改善面板响应和运动补偿。",
+          "example": "The monitor's slow pixel response causes visible ghosting in fast-moving games."
+        }
+      ]
+    },
+    {
+      "term": "gaslight",
+      "language": "en",
+      "aliases": ["gaslighting"],
+      "brief": "源自话剧《煤气灯下》的英语词，现多指通过扭曲事实使人怀疑自身判断的心理操控。",
+      "tags": ["网络热词", "英语俚语", "心理"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "煤气灯操控",
+          "meaning": "心理学与日常语境中，指通过否认事实、扭曲信息、否定感受等方式，使对方逐渐怀疑自己的记忆、感知或判断力，从而实施控制的心理操纵；也作动词使用。",
+          "keywords": ["心理操纵", "煤气灯效应", "否认事实", "gaslight", "心理虐待", "操控"],
+          "note": "名称源自 1938 年话剧《煤气灯下》；日常使用不应随意把意见分歧都称为煤气灯操控，长期操控的认定需结合具体行为模式。",
+          "example": "He tried to gaslight her into believing she had imagined the argument."
+        }
+      ]
+    },
+    {
+      "term": "locked in",
+      "language": "en",
+      "brief": "网络俚语形容高度专注、全力投入的状态；字面也可指被锁在某个空间内而无法离开。",
+      "tags": ["网络热词", "英语俚语"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "全神贯注；进入状态",
+          "meaning": "英语网络俚语，形容人目标明确、高度专注并全力投入某事的状态，常用于备考、比赛、训练或工作场景，常见搭配为 be locked in。",
+          "keywords": ["英语俚语", "专注", "投入", "locked in", "网络流行语", "状态"],
+          "note": "来自短语 lock in 的过去分词，社交媒体上常以“锁定状态”的比喻使用，多带积极、鼓劲的语气。",
+          "example": "With finals next week, she's completely locked in."
+        },
+        {
+          "domain": "everyday",
+          "label": "被锁住；被困",
+          "meaning": "字面义，指人或物被锁在房间、建筑或容器等空间内而无法离开；也可表示被某事束缚或困住。",
+          "keywords": ["锁住", "被困", "室内", "locked in", "字面义", "门"],
+          "note": "作字面义时通常需要上下文说明地点或处境；作网络俚语时则强调专注状态，两者语气和用法不同。",
+          "example": "The keys were missing, and they realized they were locked in."
+        }
+      ]
+    },
+    {
+      "term": "touch grass",
+      "language": "en",
+      "brief": "英语网络调侃语，字面为“摸摸草”，劝人少上网、回归现实，也常被反讽用来嘲笑他人脱节。",
+      "tags": ["网络热词", "英语俚语", "网络文化"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "回归现实；出去走走",
+          "meaning": "英语网络调侃语，字面意思是“摸摸草”，用来劝人少上网、离开屏幕、多参与现实生活和户外活动；也常被反讽式地用来嘲讽他人言行脱离现实。",
+          "keywords": ["网络用语", "回归现实", "户外活动", "touch grass", "网络调侃", "脱节"],
+          "note": "语气可轻可重，直接对他人使用可能带有冒犯意味，更适合自嘲或熟人之间的玩笑；它并非心理健康建议。",
+          "example": "You've been scrolling for six hours—go touch grass and get some fresh air."
+        }
+      ]
+    },
+    {
+      "term": "aura",
+      "language": "en",
+      "brief": "网络语境中指个人气场或戏谑性的“气场积分”；医学中指导疾病发作前的先兆症状。",
+      "tags": ["网络热词", "英语俚语", "医学"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "气场；魅力值",
+          "meaning": "网络语境中，泛指个人散发的风格、气场或吸引力；在短视频和社交媒体流行的“aura points／气场积分”梗中，被戏称为因酷炫或尴尬行为而增加或扣除的数值。",
+          "keywords": ["网络俚语", "气场", "魅力", "aura", "气场积分", "网络梗"],
+          "note": "“aura points”是 2024 年前后走红的网络句式，属于戏谑性评价，并没有客观量表，也不等同于稳定的人格测量。",
+          "example": "He tripped in front of the whole class and lost a thousand aura points."
+        },
+        {
+          "domain": "medicine",
+          "label": "先兆",
+          "meaning": "医学上，指偏头痛、癫痫等神经系统发作之前或发作初期出现的可逆感觉、视觉、运动或自主神经症状，如闪光、麻木或言语困难。",
+          "keywords": ["神经病学", "偏头痛", "癫痫", "aura", "先兆症状", "感觉异常"],
+          "note": "先兆的具体表现因人、因病而异，突然出现视觉或神经症状需要及时就医，不能仅凭网络描述自行判断。",
+          "example": "She sees flashing lights as an aura before a migraine."
+        }
+      ]
+    },
+    {
+      "term": "cooked",
+      "language": "en",
+      "brief": "英语网络俚语，形容陷入麻烦、精疲力竭或彻底没戏；字面义则指食物已经被煮熟。",
+      "tags": ["网络热词", "英语俚语"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "完蛋了；被拿捏",
+          "meaning": "英语网络俚语，形容人处境不妙、已经没戏、精疲力竭或无力应对，常用于“I'm cooked”等自嘲表达，也可指某人被批评、被击败或被彻底压制。",
+          "keywords": ["英语俚语", "完蛋", "精疲力竭", "cooked", "网络用语", "处境不妙"],
+          "note": "语气夸张，具体表示“完蛋”“累垮”还是“被击败”需看上下文；字面义仍是“煮熟的”，网络俚语来源与烹饪义之间的关联是隐喻性的。",
+          "example": "I forgot the deadline was today—I'm so cooked."
+        },
+        {
+          "domain": "everyday",
+          "label": "煮熟的；烹饪过的",
+          "meaning": "字面义，指食物经过加热烹制而成熟、可供食用的状态。",
+          "keywords": ["烹饪", "煮熟", "加热", "cooked", "食物", "熟透"],
+          "note": "英语中 cook 作动词表示烹饪，cooked 是其过去式和过去分词；在健身或营养语境中也可指“熟制食品”，与“生食”相对。",
+          "example": "Make sure the chicken is thoroughly cooked before serving."
+        }
+      ]
+    },
+    {
+      "term": "搭子",
+      "language": "zh-CN",
+      "brief": "围绕具体活动结伴的人；也指以特定需求为纽带的轻量、低负担陪伴关系。",
+      "tags": ["网络热词", "社交"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "everyday",
+          "label": "结伴伙伴",
+          "meaning": "日常语境中，指在吃饭、运动、旅游、学习等具体活动中结伴的人；关系通常围绕共同活动展开，比密友关系更轻量。",
+          "keywords": ["同伴", "结伴", "社交", "搭子", "轻社交", "活动"],
+          "note": "可以是现实朋友，也可能是网络上临时招募的同伴；相处边界和期待通常由双方约定。",
+          "example": "周末我约了饭搭子去吃火锅。"
+        },
+        {
+          "domain": "internet",
+          "label": "轻量陪伴关系",
+          "meaning": "网络语境中，指以特定兴趣或需求为纽带、保持一定边界和低情感负担的陪伴关系，强调“有搭伴、不过度介入”，是年轻人轻社交的一种表现。",
+          "keywords": ["轻社交", "边界感", "临时陪伴", "搭子文化", "网络社交", "需求"],
+          "note": "与“朋友”相比，搭子关系通常范围更窄、可替代性更高，但具体亲疏因人而异，不宜一概而论。",
+          "example": "他们不是传统意义上的密友，更像是彼此尊重的旅行搭子。"
+        }
+      ]
+    },
+    {
+      "term": "情绪价值",
+      "language": "zh-CN",
+      "brief": "人际与心理语境中指带来的情感支持；营销中指产品或品牌满足消费者情感与体验需求的价值。",
+      "tags": ["网络热词", "心理", "营销"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "everyday",
+          "label": "情感支持价值",
+          "meaning": "在人际关系与日常心理支持语境中，指一个人或一段关系给他人带来的被理解、被安慰、被肯定等情绪收益，以及由此缓解负面感受、增进幸福感的作用。",
+          "keywords": ["情感支持", "共情", "人际关系", "情绪价值", "心理需求", "陪伴"],
+          "note": "它不是严格的临床心理学术语，更多是流行表达；健康关系既需要情绪支持，也需要尊重边界与责任分担。",
+          "example": "她一句认真的安慰，给了刚失恋的朋友很高的情绪价值。"
+        },
+        {
+          "domain": "finance",
+          "label": "体验与情感溢价",
+          "meaning": "在营销与消费语境中，指商品、品牌或服务通过情感共鸣、审美、陪伴感等满足消费者心理需求，进而影响偏好、付费意愿和品牌认同的价值。",
+          "keywords": ["营销", "消费者", "情感共鸣", "情绪价值", "品牌", "体验"],
+          "note": "它不同于会计上的可辨认资产或独立科目，更多是商业分析与传播中的概念，是否能持续变现取决于产品与信任。",
+          "example": "这个新茶饮品牌主打“治愈感”，卖的正是情绪价值。"
+        }
+      ]
+    },
+    {
+      "term": "班味",
+      "language": "zh-CN",
+      "brief": "网络流行语，指因上班而显露的疲惫、倦怠气质与职场规训痕迹，多用于自嘲。",
+      "tags": ["网络热词", "职场"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "职场倦怠感",
+          "meaning": "网络流行语，形容上班后因工作疲惫、压力和职场规训而显露出的倦怠状态与气质，如面色疲惫、穿着随意、言行趋向程式化，常与“失去灵气”“松弛感消失”等说法相连。",
+          "keywords": ["网络流行语", "职场", "疲惫感", "班味", "打工人", "自嘲"],
+          "note": "源于上班族对自身状态的自嘲与调侃，带有夸张色彩，不是医学诊断；常与“去班味”等说法相对使用。",
+          "example": "连续加班一周后，他对着镜子感叹自己班味太重。"
+        }
+      ]
+    },
+    {
+      "term": "松弛感",
+      "language": "zh-CN",
+      "brief": "网络流行语，指面对压力时从容不紧绷的状态，也形容表达或风格自然、不刻意。",
+      "tags": ["网络热词", "心态"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "everyday",
+          "label": "从容心态",
+          "meaning": "网络流行语，指面对压力、变化或外界评价时保持平和、接纳、不紧绷、不过度控制的心态与处事状态，也用来形容自然、不刻意的风格。",
+          "keywords": ["从容", "心态", "压力", "松弛感", "情绪调节", "自然"],
+          "note": "流行语常将其与“内卷”“紧绷感”对举；它不意味着懒散或放弃责任，而是强调内在的余裕与弹性。",
+          "example": "考试临近，她仍能按自己的节奏复习，透出一种难得的松弛感。"
+        }
+      ]
+    },
+    {
+      "term": "破防",
+      "language": "zh-CN",
+      "brief": "游戏中指击破防御；网络语境指心理防线被触动，忍不住落泪、愤怒或深受触动。",
+      "tags": ["网络热词", "游戏", "情绪"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "gaming",
+          "label": "击破防御",
+          "meaning": "游戏语境中，指攻击或技能突破对方的防御状态，使防护值、防御姿态或减伤效果失效，从而能够造成更高伤害或使其进入受创状态。",
+          "keywords": ["游戏", "防御", "攻击", "破防", "格挡", "伤害"],
+          "note": "不同游戏的“破防”机制不同，可能表现为击破护盾、削减韧性条或触发硬直；不要与一般减防效果混同。",
+          "example": "Boss 蓄力后的重击可以直接破防。"
+        },
+        {
+          "domain": "internet",
+          "label": "心理防线被触动",
+          "meaning": "网络语境中，指心理防线被某些言论、情节或经历突破，忍不住流泪、愤怒、感动或情绪失控；也常带调侃地表示“被戳中了”。",
+          "keywords": ["网络流行语", "情绪", "心理防线", "破防", "感动", "自嘲"],
+          "note": "与游戏中的原义不同，网络义强调情绪反应；可用于严肃的情绪表达，也可用于夸张的玩笑，如“被一句台词整破防了”。",
+          "example": "看到老朋友发来的长消息，她一下子就破防了。"
+        }
+      ]
+    },
+    {
+      "term": "硬控",
+      "language": "zh-CN",
+      "brief": "游戏中指强制限制目标行动的控制效果；网络语境形容极具吸引力，让人挪不开眼或沉浸其中。",
+      "tags": ["网络热词", "游戏", "注意力"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "gaming",
+          "label": "强制控制",
+          "meaning": "游戏机制中，指不依赖目标意愿、使其在一定时间内无法行动、无法施放技能或失去控制的效果，如眩晕、冰冻、嘲讽、击飞等，与减速等“软控”相对。",
+          "keywords": ["游戏机制", "控制效果", "眩晕", "硬控", "团战", "无法行动"],
+          "note": "硬控通常有明确持续时间、命中条件和免疫或解控方式；不同游戏对“硬控”的范围划分可能不同。",
+          "example": "这局阵容控制很足，射手被对面硬控后几乎无法输出。"
+        },
+        {
+          "domain": "internet",
+          "label": "强势吸引",
+          "meaning": "网络流行语，形容某人或某事物极具吸引力，让人不由自主地停下来反复观看、沉浸其中或难以移开注意力，常见于“硬控我十秒”“被硬控了”等夸张说法。",
+          "keywords": ["网络流行语", "吸引力", "沉浸", "硬控", "注意力", "短视频"],
+          "note": "由游戏中的控制效果引申为被内容“牢牢抓住”，多带调侃意味；被吸引不等于成瘾，也并非临床或心理诊断。",
+          "example": "这段舞蹈太有节奏感了，硬控我看了三遍。"
+        }
+      ]
+    },
+    {
+      "term": "偷感",
+      "language": "zh-CN",
+      "brief": "网络流行语，形容社交中拘谨放不开、怕被注意，或悄悄做事不愿声张的状态。",
+      "tags": ["网络热词", "社交"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "拘谨；隐秘感",
+          "meaning": "网络流行语，形容人在公共场合或社交中拘谨、放不开、不敢引人注意，像在偷偷做事一样不自在；也可形容刻意低调、悄悄行动而不愿声张的状态。",
+          "keywords": ["网络流行语", "拘谨", "社交", "偷感", "不自然", "低调"],
+          "note": "多用于自嘲或调侃，并非道德意义上的“偷窃”；它反映的可能是害羞、社交焦虑或对隐私边界的重视，应结合具体情况理解。",
+          "example": "第一次参加公司团建，他低调地坐在角落，偷感很重。"
+        }
+      ]
+    },
+    {
+      "term": "显眼包",
+      "language": "zh-CN",
+      "brief": "网络流行语，指高调抢眼、爱表现或言行逗趣、容易成为焦点的人或事物，常带调侃意味。",
+      "tags": ["网络热词", "社交"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "抢眼活宝",
+          "meaning": "网络语境中，指在人群、场合或社交平台上言行高调、逗趣、造型出挑、容易成为焦点的人或事物，常带亲昵调侃的意味，但也可用于轻微的贬义。",
+          "keywords": ["网络流行语", "高调", "抢眼", "显眼包", "搞笑", "焦点"],
+          "note": "原为部分方言中形容爱出风头、有失体面的说法，后来在网络上转为更轻松的调侃；是褒是贬取决于语气、关系和具体行为。",
+          "example": "别人都在安静拍照，只有他举着巨大玩偶摆造型，真是全场的显眼包。"
+        }
+      ]
+    },
+    {
+      "term": "红温",
+      "language": "zh-CN",
+      "brief": "网络流行语，形容因受挫、被冒犯或尴尬而脸红、急躁、情绪上头，常带调侃语气。",
+      "tags": ["网络热词", "情绪"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "羞恼；急了",
+          "meaning": "网络流行语，形容人因被冒犯、受挫或尴尬而脸红、急躁、情绪上头，常用来调侃对方“急了、恼羞成怒”，也可用于自嘲。",
+          "keywords": ["网络流行语", "生气", "尴尬", "红温", "游戏直播", "情绪上头"],
+          "note": "原常见于游戏及直播语境，带有夸张和戏谑色彩；正式沟通中应视双方关系使用，也不宜用它否定他人的真实不满。",
+          "example": "被弹幕连续调侃后，他明显红温了，说话都开始结巴。"
+        }
+      ]
+    },
+    {
+      "term": "city不city",
+      "language": "zh-CN",
+      "brief": "网络流行语，以中英混用的问法评价某地、某物或体验是否时髦、现代、有都市感。",
+      "tags": ["网络热词", "文旅", "中英混用"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "洋气；都市感",
+          "meaning": "网络流行语，源自外国博主在中文短视频中用“city不city”询问某地或某种体验是否时髦、现代、洋气、有都市气息；走红后也被用来评价穿搭、店铺或生活方式是否有格调。",
+          "keywords": ["网络流行语", "中英混用", "时髦", "city", "都市感", "文旅"],
+          "note": "2024 年经在华外国博主的中文短视频带火，并被《咬文嚼字》列入当年十大流行语；属于带玩笑色彩的中英混用，不是规范英语表达。",
+          "example": "这家开在老街里的咖啡店，city不city？"
+        }
+      ]
+    },
+    {
+      "term": "搞抽象",
+      "language": "zh-CN",
+      "brief": "网络语境中用无厘头、反讽或夸张荒诞的方式表达和互动，并不以严谨逻辑或传统审美为目标。",
+      "tags": ["网络热词", "网络文化"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "荒诞戏谑表达",
+          "meaning": "网络语境中，指用无厘头、反讽、夸张、跳跃或不合常规的方式说话、创作和互动，以制造荒诞感、消解严肃或表达情绪；其“抽象”并非哲学或艺术理论中的严格概念。",
+          "keywords": ["网络流行语", "无厘头", "荒诞", "搞抽象", "戏谑", "网络表达"],
+          "note": "带有戏谑、解构和圈层交流的性质，并非所有难懂或胡言乱语都可称为搞抽象；在正式场合需注意语境和分寸。",
+          "example": "主播突然用方言给水果配音，观众纷纷刷屏说他在搞抽象。"
+        }
+      ]
+    },
+    {
+      "term": "已读乱回",
+      "language": "zh-CN",
+      "brief": "网络流行语，由“已读不回”仿造，指看完消息后故意答非所问、乱扯或错位回应。",
+      "tags": ["网络热词", "社交"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "刻意错位回应",
+          "meaning": "网络语境中，指看到对方消息后，故意用毫不相关、答非所问、夸张离谱或错位的内容回应，常用来回避尴尬问题、表达敷衍或不满，也可纯粹作为无厘头幽默。",
+          "keywords": ["网络流行语", "答非所问", "回避", "已读乱回", "已读不回", "社交"],
+          "note": "由“已读不回”仿造而来；它与真的没看懂问题不同，通常是有意为之，在严肃沟通或工作场合使用可能造成误解或失礼。",
+          "example": "亲戚追问工资，他干脆发了一张猫的照片，选择已读乱回。"
+        }
+      ]
+    },
+    {
+      "term": "赛博对账",
+      "language": "zh-CN",
+      "brief": "网络流行语，指网民在社交平台上互相核对收入、物价、开支等生活账目，也泛指线上核账。",
+      "tags": ["网络热词", "生活成本"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "线上核账",
+          "meaning": "网络流行语，指网民在社交平台上互相核对、比较各自的收入、房租、物价、医疗或日常开支等数字与细节，以验证信息、寻找参照或自我调侃；也泛指借助线上数据核对账目。",
+          "keywords": ["网络流行语", "生活成本", "跨文化比较", "赛博对账", "社交平台", "核账"],
+          "note": "“对账”本是会计用语，加上“赛博”后带调侃色彩，多用于跨地域、跨群体的生活成本比对；个人晒出的数字未必具有统计代表性。",
+          "example": "两国网友在评论区交换工资和房租信息，戏称这是一场赛博对账。"
+        }
+      ]
+    },
+    {
+      "term": "水灵灵",
+      "language": "zh-CN",
+      "brief": "本形容新鲜润泽或清秀有生气；网络句式“水灵灵地×××”中常作戏谑状语，突出生动或反差。",
+      "tags": ["网络热词", "语言"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "everyday",
+          "label": "新鲜润泽",
+          "meaning": "形容果蔬等新鲜饱满、水分充足，也可形容人的眼睛明亮有神、容貌清秀而富有生气。",
+          "keywords": ["新鲜", "润泽", "饱满", "水灵灵", "果蔬", "明亮"],
+          "note": "本义为状态形容词，常作定语、谓语或补语，如“水灵灵的青菜”“眼睛水灵灵的”。",
+          "example": "清晨刚摘下来的樱桃水灵灵的，看着就新鲜。"
+        },
+        {
+          "domain": "internet",
+          "label": "戏谑性状语",
+          "meaning": "网络流行语，源自“水灵灵”的形容词用法，通过“水灵灵地+动词或结果”的搭配制造反差和戏谑感，用来强调某种动作、处境或结果来得直接、鲜活或出人意料，未必保留“水润”的本义。",
+          "keywords": ["网络流行语", "旧词新用", "状语", "水灵灵", "反差", "戏谑"],
+          "note": "2024 年走红的“水灵灵地×××”句式使这一用法广泛传播，属于旧词新用，应结合具体搭配理解，不宜一律按字面翻译。",
+          "example": "任务刚布置完，他就水灵灵地请假了。"
+        }
+      ]
+    },
+    {
+      "term": "活人感",
+      "language": "zh-CN",
+      "brief": "网络流行语，指公众人物、品牌或内容不端着、有真实情绪和生活瑕疵，给人鲜活可信的感觉。",
+      "tags": ["网络热词", "社交媒体"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "真实生活气息",
+          "meaning": "网络语境中，形容公众人物、品牌账号或内容创作者不机械、不端着、不按完美人设表演，而是像真实普通人一样有情绪、有瑕疵、自然互动，给人鲜活可信的感觉；也指内容中可见的具体生活气息。",
+          "keywords": ["网络流行语", "真实感", "生活气息", "活人感", "社交媒体", "人设"],
+          "note": "是近年兴起的网络评价用语，常与“人机感”相对；它强调真实和共情，但不意味着把不专业、无边界或冒犯他人当作真实。",
+          "example": "这家品牌账号会认真回复留言、也会自嘲犯错，被网友夸有活人感。"
+        }
+      ]
+    },
+    {
+      "term": "内卷",
+      "language": "zh-CN",
+      "brief": "原为学术概念，指内部不断精细化却难有质变；网络语境多指收益不增、竞争却不断加码的内耗。",
+      "tags": ["网络热词", "社会", "学术"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "academic",
+          "label": "内卷化",
+          "meaning": "学术语境中，指社会、经济或文化体系在外部扩张受限时，内部不断精细化、复杂化却难以实现质变或效率跃升的过程；人类学家格尔茨曾用其分析印尼的水稻农业。",
+          "keywords": ["学术概念", "内卷化", "格尔茨", "内卷", "农业", "增长停滞"],
+          "note": "英文常作 involution；这一概念后被用于历史、经济和组织研究，具体所指随学者和学科而变化。",
+          "example": "学者用“内卷化”描述传统农业在劳动力持续投入下难以突破的低水平均衡。"
+        },
+        {
+          "domain": "internet",
+          "label": "过度竞争",
+          "meaning": "网络流行语与日常语境中，指在有限资源或单一评价标准下，群体不断加码努力、延长工时或抬高门槛，导致竞争加剧而整体收益并未相应增加的现象，如“教育内卷”“职场内卷”。",
+          "keywords": ["网络流行语", "过度竞争", "内耗", "内卷", "教育", "职场"],
+          "note": "它是对竞争结构的一种批判性描述，不等同于个人努力；讨论时应区分个体选择与制度性、群体性问题。",
+          "example": "原本六点就能下班，大家却纷纷留到九点，这种没有产出的内卷让人疲惫。"
+        }
+      ]
+    },
+    {
+      "term": "躺平",
+      "language": "zh-CN",
+      "brief": "本指身体平躺休息；网络语境中指面对竞争压力主动降低欲望、减少投入，选择低欲望生活方式。",
+      "tags": ["网络热词", "社会", "心态"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "everyday",
+          "label": "平躺休息",
+          "meaning": "日常字面义，指身体平躺或躺下休息、放松，不带有额外的社会评价。",
+          "keywords": ["姿势", "平躺", "休息", "躺平", "放松", "身体"],
+          "note": "作字面义时通常描述具体动作或姿势；网络流行语中的“躺平”则更多指生活态度与策略。",
+          "example": "忙了一整天，他回到家只想躺平休息。"
+        },
+        {
+          "domain": "internet",
+          "label": "低欲望应对",
+          "meaning": "网络流行语，指面对高强度竞争、房价和生活压力时，部分年轻人主动降低消费、职业野心与生活节奏，选择不加班、不追逐高消费或世俗成功等低欲望生活方式；有时也指暂时休整、拒绝被过度竞争裹挟。",
+          "keywords": ["网络流行语", "低欲望", "反内卷", "躺平", "生活压力", "退出竞争"],
+          "note": "2021 年前后在中国互联网引发广泛讨论，常与“内卷”对举；它更多是一种心态表达和应对策略，不等于完全不工作、不负责或放弃生活。",
+          "example": "比起继续在加班中消耗自己，他选择降薪换一份节奏更慢的工作，暂时躺平。"
+        }
+      ]
+    },
+    {
+      "term": "doomscrolling",
+      "language": "en",
+      "brief": "网络用语，指难以停止地连续浏览大量负面或令人焦虑的新闻与社交媒体内容。",
+      "tags": ["网络热词", "英语新词", "社交媒体"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "强迫性刷负面新闻",
+          "meaning": "指习惯性地、难以停止地连续浏览大量负面、灾难性或令人焦虑的新闻与社交媒体内容，即使感到疲惫或不安仍继续刷下去。",
+          "keywords": ["网络行为", "负面新闻", "社交媒体", "doomscrolling", "信息焦虑", "刷屏"],
+          "note": "由 doom（厄运）与 scrolling（滚动浏览）组合而成，常用来描述信息过载下的媒介使用习惯，不等同于临床诊断。",
+          "example": "She spent the whole night doomscrolling before the election."
+        }
+      ]
+    },
+    {
+      "term": "doomspending",
+      "language": "en",
+      "aliases": ["doom spending"],
+      "brief": "网络新词，指因对经济前景或生活压力感到焦虑而冲动消费、寻求即时安慰的行为。",
+      "tags": ["网络热词", "英语新词", "消费"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "焦虑性消费",
+          "meaning": "网络新词，指因对经济前景、新闻时事或生活压力感到焦虑，而通过冲动购物或消费来寻求即时安慰、掌控感的行为。",
+          "keywords": ["网络用语", "焦虑消费", "冲动购物", "doomspending", "情绪消费", "经济压力"],
+          "note": "由 doom 与 spending 组合，常见直译为“末日消费”；属于对消费心理的调侃式描述，不等同于临床上的强迫性购物障碍。",
+          "example": "Worried about the economy, he went doomspending on gadgets he did not need."
+        }
+      ]
+    },
+    {
+      "term": "quiet quitting",
+      "language": "en",
+      "aliases": ["quietquitting"],
+      "brief": "职场网络流行语，指员工只完成分内工作和约定工时，不再主动承担额外任务或追求超额表现。",
+      "tags": ["网络热词", "职场", "英语新词"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "只做分内事",
+          "meaning": "职场网络流行语，指员工不再主动加班、承担职责以外的任务或追求“超额表现”，只按岗位要求和约定工时完成工作；并非正式辞职，也不等于完全放弃工作。",
+          "keywords": ["职场", "工作边界", "quiet quitting", "网络流行语", "工时", "额外付出"],
+          "note": "2022 年前后经社交媒体广泛传播，常被用来表达对过度加班和职业倦怠的反思；将其视为健康边界还是消极怠工，取决于岗位职责与具体讨论立场。",
+          "example": "After months of unpaid overtime, she adopted quiet quitting and left at six."
+        }
+      ]
+    },
+    {
+      "term": "coffee badging",
+      "language": "en",
+      "brief": "职场新词，指混合办公员工到办公室短暂露面、喝杯咖啡便离开，以应付出勤要求。",
+      "tags": ["网络热词", "职场", "混合办公"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "打卡式到岗",
+          "meaning": "混合办公语境中的职场新词，指员工到办公室短暂露面、打个卡或喝杯咖啡，随后很快离开，以完成出勤要求但避免长时间通勤或办公室工作。",
+          "keywords": ["混合办公", "职场", "出勤打卡", "coffee badging", "远程办公", "形式主义"],
+          "note": "由 coffee 与 badging（刷卡或佩戴工牌）组合，带有对形式化出勤要求的调侃；是否可行取决于公司的考勤与办公政策。",
+          "example": "Under the new return-to-office rule, some employees are coffee badging just to show their faces."
+        }
+      ]
+    },
+    {
+      "term": "loud budgeting",
+      "language": "en",
+      "brief": "网络理财新词，指坦率公开自己的预算与消费取舍，主动拒绝超支邀请，以坚持财务目标。",
+      "tags": ["网络热词", "个人理财", "消费观念"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "公开做预算",
+          "meaning": "网络理财新词，指坦率、公开地谈论自己的预算和消费选择，主动拒绝超出承受能力的邀请或消费，以抵抗攀比压力并坚持财务目标。",
+          "keywords": ["个人理财", "预算公开", "理性消费", "loud budgeting", "财务边界", "网络用语"],
+          "note": "由 loud budgeting 直译而来，强调把“这项消费不在预算内”说出来，不等于哭穷或公开全部账户细节；是消费沟通方式而非严格的财务规划工具。",
+          "example": "She practices loud budgeting by telling friends upfront that dining out is not in this month's plan."
+        }
+      ]
+    },
+    {
+      "term": "meme",
+      "language": "en",
+      "brief": "文化研究中指经模仿而传播的文化元素；网络语境中指被大量改编、传播的梗、图片或句式。",
+      "tags": ["网络文化", "学术", "多义词"],
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "网络梗；迷因",
+          "meaning": "在互联网与社交媒体语境中，指被大量网民模仿、改编和传播的文化片段，可表现为图片、视频、句式、口头禅或行为模板，常带幽默或讽刺意味。",
+          "keywords": ["网络文化", "病毒传播", "社交平台", "meme", "网络梗", "表情包"],
+          "note": "网络义强调易复制、可变形的传播形式；理解具体 meme 时需结合图文、出处和社群语境，不能只按字面翻译。",
+          "example": "The phrase became a meme after users paired it with pictures of surprised cats."
+        },
+        {
+          "domain": "academic",
+          "label": "文化基因；迷因",
+          "meaning": "在文化演化与传播研究中，指通过模仿、变异和选择而传播的观念、行为、风格或文化元素；这一概念由理查德·道金斯在《自私的基因》中提出。",
+          "keywords": ["文化演化", "模因", "道金斯", "meme", "文化传播", "模仿"],
+          "note": "学术用法关注文化复制与传播机制，网络语境则更具体地指好复制、易变形的梗图或流行片段，两者相关但不等同。",
+          "example": "The researcher treated the slogan as a meme that spread through imitation."
+        }
+      ]
+    },
+    {
+      "term": "slang",
+      "language": "en",
+      "brief": "特定群体或场景中使用的非正式口语表达，常带调侃、创新或身份认同色彩，不等于单纯的粗话。",
+      "tags": ["语言", "学术", "口语"],
+      "senses": [
+        {
+          "domain": "academic",
+          "label": "俚语；行话",
+          "meaning": "语言学与社会语言语境中，指特定群体、亚文化、行业或场景中使用的非正式口语词和表达，常带新颖、调侃或身份认同色彩，并可能随使用扩散进入共同语。",
+          "keywords": ["语言学", "口语", "非正式表达", "slang", "群体认同", "行话"],
+          "note": "slang 不等于“错误语言”或单纯的脏话；其边界随时间和社群变化，正式写作中通常需按语体与读者选择是否使用。",
+          "example": "Internet slang changes quickly and often varies by community."
+        }
+      ]
+    },
+    {
+      "term": "cringe",
+      "language": "en",
+      "brief": "网络语境形容令人尴尬、不自在的言行；作动词时指因恐惧或厌恶而畏缩，也可指讨好。",
+      "tags": ["网络热词", "英语俚语", "多义词"],
+      "trending": true,
+      "senses": [
+        {
+          "domain": "internet",
+          "label": "尴尬到不适",
+          "meaning": "网络与日常口语中，常作形容词或感叹语，形容某人言行、作品或社交场面令人感到替人尴尬、不自在或“脚趾抠地”，也可指这种尴尬感本身。",
+          "keywords": ["网络俚语", "尴尬", "不自在", "cringe", "社交", "感叹"],
+          "note": "网络用法多带夸张和调侃，常用于评价表演、发言或尴尬场面；直接用来评价他人时需注意语气和场合。",
+          "example": "His outdated dance video was so cringe that he deleted it the next day."
+        },
+        {
+          "domain": "everyday",
+          "label": "畏缩；谄媚",
+          "meaning": "作动词时，指因恐惧、厌恶或不安而身体畏缩、退缩，也可指卑躬屈膝地讨好他人。",
+          "keywords": ["动词", "畏缩", "退缩", "cringe", "讨好", "恐惧"],
+          "note": "这是较传统的字面与书面用法，与网络语境中的形容词用法不同；阅读时可通过句子成分判断是动词还是评价性用法。",
+          "example": "He cringed at the sound of the drill."
+        }
+      ]
+    },
+    {
+      "term": "agency",
+      "language": "en",
+      "brief": "可指法律与商务中的代理关系或代理机构，也可指个人在结构中的能动性，或泛指专门机构。",
+      "tags": ["法律", "社会学", "多义词"],
+      "senses": [
+        {
+          "domain": "law",
+          "label": "代理；代理权",
+          "meaning": "在法律与商务语境中，指代理人代表委托人或企业实施法律行为、开展业务的关系、权限或制度，常见于房地产经纪、广告代理和诉讼代理等安排。",
+          "keywords": ["代理关系", "授权", "委托", "agency", "经纪", "法律"],
+          "note": "与 agent 侧重“代理人”不同，agency 更常指代理关系、权限或制度；具体权利义务取决于授权范围与适用法律。",
+          "example": "The contract clearly defined the agency between the homeowner and the real estate firm."
+        },
+        {
+          "domain": "academic",
+          "label": "能动性",
+          "meaning": "在社会学、心理学与哲学语境中，指个人或群体在既定社会结构和约束下作出选择、采取行动并影响环境的能力，常译作“能动性”或“主体性”。",
+          "keywords": ["社会学", "能动性", "自主行动", "agency", "结构", "选择"],
+          "note": "学术讨论中常与“结构”（structure）对举，强调行动者并非完全被外部条件决定；不要与商业语境中的“代理机构”混淆。",
+          "example": "The study examines how workers exercise agency within rigid corporate hierarchies."
+        },
+        {
+          "domain": "everyday",
+          "label": "机构；代理行",
+          "meaning": "日常与商务语境中，指承担特定职能的组织或代理业务公司，如政府机构、旅行代理或广告代理公司。",
+          "keywords": ["机构", "政府部门", "代理公司", "agency", "组织", "服务"],
+          "note": "常以复合词出现，如 government agency 指政府机构、travel agency 指旅行社；具体指哪一种组织要看修饰语和上下文。",
+          "example": "She booked the tour through a local travel agency."
+        }
+      ]
+    },
+    {
+      "term": "revenue",
+      "language": "en",
+      "brief": "企业销售商品或提供服务取得的总收入；公共财政中也可指政府通过税收等取得的收入。",
+      "tags": ["财务", "会计", "商业"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "营业收入；财政收入",
+          "meaning": "会计与财务中，指企业在正常经营活动中销售商品、提供服务或让渡资产使用权等取得的经济利益总流入；在公共财政中，也可指政府通过税收、收费等取得的收入。",
+          "keywords": ["营业收入", "销售收入", "利润表", "revenue", "财政收入", "会计"],
+          "note": "营业收入通常按总额列示，不等于利润或现金流入；不同会计准则与行业口径下，收入确认的时点和范围可能不同。",
+          "example": "The company's revenue grew by 12% year over year."
+        }
+      ]
+    },
+    {
+      "term": "net income",
+      "language": "en",
+      "aliases": ["net profit"],
+      "brief": "企业在一定期间内扣除成本、费用和所得税等后的最终利润，也称净利润或净收益。",
+      "tags": ["财务", "会计", "利润"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "净利润；净收益",
+          "meaning": "会计与财务中，指企业在一定会计期间内扣除成本、费用、税金及利息等后的最终利润，通常等于利润总额减去所得税费用；个人语境中也可指扣除税费后的净收入。",
+          "keywords": ["净利润", "净收益", "利润表", "net income", "所得税", "盈利"],
+          "note": "净利润不等于经营现金流，可能受非现金项目、会计估计和一次性损益影响；分析时需结合现金流量表与其他综合收益。",
+          "example": "Net income fell despite higher revenue because operating costs rose sharply."
+        }
+      ]
+    },
+    {
+      "term": "gross margin",
+      "language": "en",
+      "brief": "财务指标，通常指营业收入减去营业成本后的毛利占营业收入的比率，反映基本盈利能力。",
+      "tags": ["财务", "财务分析", "盈利能力"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "毛利率",
+          "meaning": "财务分析中，通常指毛利（营业收入减营业成本）占营业收入的比率，用于衡量产品与主营业务在扣除期间费用前的基本盈利能力；有时也直接指毛利额。",
+          "keywords": ["毛利率", "营业收入", "营业成本", "gross margin", "财务分析", "盈利能力"],
+          "note": "毛利率的口径可能因行业与会计处理而异；毛利率高不必然代表净利润高，还需结合费用、周转和现金流分析。",
+          "example": "Its gross margin improved as input costs declined."
+        }
+      ]
+    },
+    {
+      "term": "cash flow",
+      "language": "en",
+      "brief": "一定期间内现金及现金等价物的流入与流出，常分为经营、投资和筹资活动，不等于利润。",
+      "tags": ["财务", "会计", "流动性"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "现金流",
+          "meaning": "企业或个人在一定期间内现金及现金等价物的流入与流出，通常分为经营、投资和筹资活动现金流量；也可指反映这些流入流出的现金流量表。",
+          "keywords": ["现金流入", "现金流出", "现金流量表", "cash flow", "经营现金流", "流动性"],
+          "note": "利润为正也可能因应收账款堆积而现金流紧张；自由现金流等派生指标需注意计算口径，现金流不等于期末现金余额。",
+          "example": "The company is profitable on paper but struggling with cash flow."
+        }
+      ]
+    },
+    {
+      "term": "accounts receivable",
+      "language": "en",
+      "aliases": ["account receivable", "trade receivables"],
+      "brief": "企业因赊销商品或提供服务而应向客户收取的款项，属于流动资产，需关注回收与坏账风险。",
+      "tags": ["财务", "会计", "信用风险"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "应收账款",
+          "meaning": "企业因销售商品或提供服务而应向客户收取、但尚未收到的款项，属于流动资产，通常在资产负债表中列示，并需评估回收风险与计提坏账准备。",
+          "keywords": ["应收账款", "流动资产", "赊销", "accounts receivable", "信用风险", "坏账"],
+          "note": "应收账款增加可能意味着收入尚未转化为现金；周转天数、账龄结构和坏账准备是常见分析指标。",
+          "example": "Accounts receivable rose sharply as customers delayed payment."
+        }
+      ]
+    },
+    {
+      "term": "amortization",
+      "language": "en",
+      "aliases": ["amortisation"],
+      "brief": "会计上指将无形资产等成本在受益期内分摊；金融中也指按计划分期偿还债务本金。",
+      "tags": ["财务", "会计", "贷款"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "摊销；分期偿还",
+          "meaning": "会计中，指将无形资产或长期待摊费用的成本在受益期内分期计入费用；在贷款与金融语境中，也指按还款计划分期偿还债务本金的过程。",
+          "keywords": ["会计", "无形资产", "分期摊销", "amortization", "债务本金", "费用分摊"],
+          "note": "与固定资产折旧（depreciation）不同，但常被合称“折旧摊销”；贷款语境中的 amortization 强调按计划摊还本金，不等同于会计摊销。",
+          "example": "The software license is amortized over five years."
+        }
+      ]
+    },
+    {
+      "term": "valuation",
+      "language": "en",
+      "brief": "对资产、企业或证券价值进行估计的过程或结果，常用现金流折现、可比公司等方法。",
+      "tags": ["财务", "投资", "估值"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "估值",
+          "meaning": "金融与投资中，指对资产、企业、证券或项目的经济价值进行估计的过程或结果，常用现金流折现、可比公司、成本法等方法；在创业融资中也可指融资前或融资后的企业估值。",
+          "keywords": ["企业价值", "现金流折现", "估值模型", "valuation", "资产评估", "投资"],
+          "note": "估值依赖假设与信息，不等于成交价或账面价值；不同方法和口径可能得出差异很大的结果，应关注关键假设与敏感性。",
+          "example": "Analysts questioned the startup's billion-dollar valuation."
+        }
+      ]
+    },
+    {
+      "term": "due diligence",
+      "language": "en",
+      "brief": "交易前对目标公司或资产的财务、法律与经营状况的系统核查；法律中也可指合理谨慎的注意义务。",
+      "tags": ["金融", "法律", "多义词"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "尽职调查",
+          "meaning": "在投资、并购、贷款或其他重大交易前，对目标公司或资产的财务、法律、商业、税务和技术等情况进行的系统调查与核验，以识别风险并支撑决策；常缩写为 DD。",
+          "keywords": ["尽职调查", "投资", "并购", "due diligence", "风险核查", "交易"],
+          "note": "不是简单的背景打听，通常由律师、会计师和行业顾问等协作完成；调查范围与深度应同交易规模和风险匹配。",
+          "example": "The investor carried out due diligence before signing the acquisition agreement."
+        },
+        {
+          "domain": "law",
+          "label": "合理注意；尽职义务",
+          "meaning": "法律语境中，指一个理性谨慎的人在类似情况下应当付出的注意程度，常用于判断行为人是否尽到法定义务、是否存在过失或能否免责。",
+          "keywords": ["法律", "注意义务", "合理谨慎", "due diligence", "责任", "过失"],
+          "note": "具体标准取决于法律领域与事实情境；日常表达 do one's due diligence 也可泛指做事前充分调查核实。",
+          "example": "The court asked whether the board had exercised due diligence in reviewing the deal."
+        }
+      ]
+    },
+    {
+      "term": "earnings call",
+      "language": "en",
+      "aliases": ["earnings conference call"],
+      "brief": "上市公司发布财报后举行的电话会议，管理层通常解读业绩并回答分析师和投资者提问。",
+      "tags": ["财务", "上市公司", "投资者关系"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "业绩电话会",
+          "meaning": "上市公司在发布季度或年度财报后举行的电话会议或网络直播，管理层通常介绍经营与财务业绩、提供展望，并回答分析师和投资者的提问。",
+          "keywords": ["上市公司", "财报", "电话会议", "earnings call", "投资者关系", "业绩"],
+          "note": "业绩电话会不是财报本身，也不同于年度股东大会；会议实录或回放通常可在公司投资者关系页面查阅，管理层前瞻性表述并非保证。",
+          "example": "Management raised its full-year outlook during the quarterly earnings call."
+        }
+      ]
+    },
+    {
+      "term": "merger",
+      "language": "en",
+      "brief": "两家或多家公司合并为一家公司或新实体的交易，常与收购并称为并购（M&A）。",
+      "tags": ["财务", "公司法", "并购"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "合并",
+          "meaning": "公司金融与法律中，指两家或多家企业通过法定程序合并为一家存续公司或设立新公司，原公司股东通常换取存续公司股份、现金或其他对价；常与收购并称“并购”。",
+          "keywords": ["公司合并", "并购", "企业重组", "merger", "控制权", "股东"],
+          "note": "换股合并与资产收购、股权收购在税务、债务承继和法律程序上可能不同；merger 与 acquisition 常一起使用，但法律结构并不相同。",
+          "example": "The merger created the largest logistics company in the region."
+        }
+      ]
+    },
+    {
+      "term": "acquisition",
+      "language": "en",
+      "brief": "企业通过购买股权或资产取得控制权的交易；也指一般意义上获得知识、技能或语言的过程。",
+      "tags": ["财务", "语言", "多义词"],
+      "senses": [
+        {
+          "domain": "finance",
+          "label": "收购",
+          "meaning": "公司金融与商业中，指一家公司通过购买股权、资产或其他方式取得对另一家公司或业务的控制权或重大影响力的交易；也可指所取得的资产或业务。",
+          "keywords": ["收购", "控制权", "股权交易", "acquisition", "并购", "企业战略"],
+          "note": "公司金融语境中常与 merger 合称 M&A；收购可能通过现金、换股或承担债务完成，具体效果取决于交易结构与监管审批。",
+          "example": "The acquisition gave the retailer a foothold in the European market."
+        },
+        {
+          "domain": "academic",
+          "label": "习得；获得",
+          "meaning": "在学习、心理学与语言学中，指获得知识、技能、语言或习惯的过程，如语言习得（language acquisition）强调在自然交际环境中逐步掌握语言。",
+          "keywords": ["语言习得", "学习", "技能", "acquisition", "认知", "获得"],
+          "note": "语言学中 language acquisition 常与有意识的外语学习（language learning）相区分，但两者并非绝对割裂。",
+          "example": "Her research focuses on first-language acquisition in young children."
+        }
+      ]
+    },
+    {
+      "term": "多模态",
+      "language": "zh-CN",
+      "brief": "人工智能中指同时处理或融合文本、图像、音频、视频等两种及以上信息模态的模型或任务。",
+      "tags": ["AI", "大模型"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "多模态",
+          "meaning": "人工智能中，指同时涉及或融合文本、图像、音频、视频等两种及以上信息模态的模型、任务或交互方式，例如图文理解、语音对话和视频生成。",
+          "keywords": ["人工智能", "模态融合", "图文理解", "多模态", "跨模态", "大模型"],
+          "note": "“模态”指信息呈现或感知的形式，不等于“多个模型”；多模态系统的能力范围取决于训练数据、模态对齐方式和评测方法。",
+          "example": "多模态模型可以同时理解图片和文字，并据此回答问题。"
+        }
+      ]
+    },
+    {
+      "term": "微调",
+      "language": "zh-CN",
+      "brief": "AI 中指在预训练模型上继续训练以适配任务；日常语境中指对方案、计划或参数作小幅调整。",
+      "tags": ["AI", "多义词", "模型训练"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "模型微调",
+          "meaning": "机器学习中，指在已经预训练的模型基础上，使用特定领域或任务的数据继续训练，以调整模型行为、适配任务或提升特定表现的训练方法。",
+          "keywords": ["预训练", "模型训练", "特定任务", "微调", "迁移学习", "大模型"],
+          "note": "是 fine-tuning 的常见中文译名；按更新范围可分为全参数微调和参数高效微调，需关注数据质量、过拟合与灾难性遗忘。",
+          "example": "团队用客服对话数据对模型进行了微调。"
+        },
+        {
+          "domain": "everyday",
+          "label": "细微调整",
+          "meaning": "日常语境中，指对计划、方案、参数、措辞或安排作小幅调整，使整体效果更合适。",
+          "keywords": ["微调", "调整", "细节", "优化", "方案", "日常"],
+          "note": "作日常用语时不一定是技术术语，具体调整对象取决于上下文，如“微调日程”“微调参数”。",
+          "example": "她给日程表做了些微调，留出了运动时间。"
+        }
+      ]
+    },
+    {
+      "term": "提示词",
+      "language": "zh-CN",
+      "brief": "生成式人工智能中，用户或系统提供给模型的指令、问题、示例等输入，用于引导模型生成结果。",
+      "tags": ["AI", "大模型", "提示工程"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "提示词",
+          "meaning": "生成式人工智能中，指用户或系统提供给模型的指令、问题、示例或其他输入，用来引导模型生成所需结果；英文常称 prompt。",
+          "keywords": ["提示词", "大模型", "指令", "生成式人工智能", "输入", "提示工程"],
+          "note": "与英文词条 prompt 对应；提示词可以包含上下文、示例、角色设定和格式要求，其效果受模型与任务影响，并非越冗长越好。",
+          "example": "把任务目标、输出格式和示例写进提示词，通常能减少模型的无关回答。"
+        }
+      ]
+    },
+    {
+      "term": "智能体",
+      "language": "zh-CN",
+      "brief": "人工智能中能够感知环境、调用工具并自主规划行动以完成目标的系统或程序，英文常称 agent。",
+      "tags": ["AI", "大模型", "工具调用"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "智能体",
+          "meaning": "人工智能中，指能够感知环境、调用工具并自主规划与执行步骤以完成目标的系统或程序；其自主程度和可调用工具的范围因系统设计而异。",
+          "keywords": ["智能体", "大模型", "工具调用", "自主规划", "agent", "人工智能"],
+          "note": "与英文词条 agent 的 AI 义项对应，不等同于普通聊天机器人；多步自主执行也带来权限、可追溯性和安全风险，需要适当约束与人工监督。",
+          "example": "这个智能体会先检索资料、再调用工具核对数据，最后生成报告。"
+        }
+      ]
+    },
+    {
+      "term": "思维链",
+      "language": "zh-CN",
+      "brief": "大模型在作答前分步生成中间推理内容的做法或提示方法；所展示的推理文本不等于可靠证明。",
+      "tags": ["AI", "大模型", "推理"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "思维链",
+          "meaning": "大模型推理中，指模型在给出最终答案前生成的一系列中间推理步骤；也可指通过提示或训练引导模型分步思考的方法，英文常称 chain-of-thought（CoT）。",
+          "keywords": ["大模型", "推理过程", "思维链", "chain-of-thought", "提示", "分步推理"],
+          "note": "展示出来的思维链文本不一定反映模型内部真实计算过程，也不能保证结论正确；部分模型或产品不向用户公开完整原始思维链。",
+          "example": "研究人员让模型先列出中间步骤，以观察思维链对解题表现的影响。"
+        }
+      ]
+    },
+    {
+      "term": "上下文窗口",
+      "language": "zh-CN",
+      "brief": "大语言模型一次调用能容纳的词元总量，输入、对话历史与生成内容共同占用这一上限。",
+      "tags": ["AI", "大模型", "上下文"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "上下文窗口",
+          "meaning": "大语言模型单次调用中能够处理的词元总数上限，输入提示、对话历史与生成内容都占用这一额度；英文称 context window。",
+          "keywords": ["上下文长度", "词元", "大模型", "上下文窗口", "长文本", "记忆"],
+          "note": "与英文词条 context window 对应；超出窗口的内容可能被截断、压缩或通过检索另行提供，窗口大也不代表模型能可靠利用全部信息。",
+          "example": "这份合同超过了模型的上下文窗口，需要先分段或检索相关条款。"
+        }
+      ]
+    },
+    {
+      "term": "检索增强生成",
+      "language": "zh-CN",
+      "brief": "先检索外部资料、再把相关片段作为上下文交给生成模型作答的架构，常用于知识问答。",
+      "tags": ["AI", "检索", "架构"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "检索增强生成",
+          "meaning": "人工智能中，指先从外部知识库检索与问题相关的材料，再把这些材料连同问题交给生成模型，以提升回答事实性、时效性或可追溯性的架构。",
+          "keywords": ["检索", "外部知识", "大模型", "检索增强生成", "rag", "生成"],
+          "note": "英文缩写为 RAG（retrieval-augmented generation）；效果取决于检索质量与模型对证据的使用，不能保证消除幻觉。",
+          "example": "公司把产品手册接入检索增强生成流程，让回答附带对应条款的出处。"
+        }
+      ]
+    },
+    {
+      "term": "评测",
+      "language": "zh-CN",
+      "brief": "AI 领域指用测试集和指标衡量模型表现；科技消费语境中也可指对数码等产品进行试用评价。",
+      "tags": ["AI", "数码", "多义词"],
+      "senses": [
+        {
+          "domain": "ai",
+          "label": "模型评测",
+          "meaning": "人工智能中，指用测试集、任务、指标和相对固定的流程衡量模型能力、可靠性或安全性的活动，也指相应的评测基准与结果。",
+          "keywords": ["模型评测", "基准测试", "测试集", "大模型", "评测指标", "人工智能"],
+          "note": "评测结果受测试集质量、提示方式、数据污染和评分规则影响；单一榜单不能代表模型在全部真实场景中的表现。",
+          "example": "团队从准确性、幻觉率和推理成本三方面对新模型进行评测。"
+        },
+        {
+          "domain": "tech",
+          "label": "产品测评",
+          "meaning": "在消费电子与媒体语境中，指对手机、电脑、软件等产品进行实际试用、比较和评价，并向读者或观众提供购买参考的文章、视频或活动。",
+          "keywords": ["产品测评", "数码", "横向对比", "评测", "使用体验", "消费者"],
+          "note": "产品评测常含主观判断与商业合作，阅读时应注意测试方法、样本条件和利益披露。",
+          "example": "他发布了一期旗舰手机续航与影像的详细评测。"
+        }
+      ]
+    }
+  ]
+}

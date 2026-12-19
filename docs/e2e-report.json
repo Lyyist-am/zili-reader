@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "at": "2026-12-19T07:24:17.175Z",
+  "durationMs": 18825,
+  "bundledVersion": "2026.12.1",
+  "remoteVersion": "2026.12.2",
+  "remoteTerm": "chronosentinel",
+  "feedRequests": 3,
+  "steps": [
+    {
+      "name": "home rendered",
+      "ms": 4581,
+      "title": "字里 ZILI · 把语境还给词语"
+    },
+    {
+      "name": "desktop selection lookup works",
+      "ms": 6535,
+      "note": "agent → 智能体, with Youdao/Free Dictionary + MyMemory translation",
+      "dockLeft": 934,
+      "paragraphRight": 857,
+      "font": "\"Heiti SC\", \"PingFang SC\", \"Microsoft YaHei UI\", \"Microsoft YaHei\", Si"
+    },
+    {
+      "name": "target language selector updates lookup",
+      "ms": 7931,
+      "note": "agent→prompt, zh-CN→ja→zh-CN"
+    },
+    {
+      "name": "settings saved and remote lexicon auto-merged",
+      "ms": 9452
+    },
+    {
+      "name": "new remote entry is browsable",
+      "ms": 10281,
+      "note": "chronosentinel · pack 2026.12.2 · 84 entries",
+      "requests": 1
+    },
+    {
+      "name": "duplicate update is idempotent",
+      "ms": 10383,
+      "requests": 2
+    },
+    {
+      "name": "floating overlay lookup and hide",
+      "ms": 12935,
+      "note": "always-on-top frameless window",
+      "window": {
+        "width": 428,
+        "height": 800,
+        "scrollWidth": 428,
+        "shellWidth": 428
+      },
+      "bounds": {
+        "x": 709,
+        "y": 8,
+        "width": 429,
+        "height": 800
+      }
+    },
+    {
+      "name": "narrow layout shows inline result without covering source",
+      "ms": 15240,
+      "paragraphBottom": 518,
+      "slotTop": 538,
+      "slotWidth": 310,
+      "viewportWidth": 390
+    },
+    {
+      "name": "settings and lexicon survive restart",
+      "ms": 18825,
+      "version": "2026.12.2",
+      "feedRequests": 3
+    }
+  ],
+  "rendererErrors": [],
+  "screenshots": [
+    "desktop-e2e-home.png",
+    "desktop-e2e-selection.png",
+    "desktop-e2e-settings.png",
+    "desktop-e2e-lexicon.png",
+    "desktop-e2e-overlay.png",
+    "desktop-e2e-narrow.png",
+    "desktop-e2e-restart.png"
+  ]
+}

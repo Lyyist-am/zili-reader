@@ -1,0 +1,51 @@
+appId: com.zili.reader.desktop
+productName: 字里
+copyright: Copyright © 2026 Zili contributors
+artifactName: Zili-${version}-${os}-${arch}.${ext}
+directories:
+  output: release
+  buildResources: build
+electronDist: node_modules/electron/dist
+files:
+  - dist/renderer/**/*
+  - dist-electron/**/*
+  - package.json
+asar: true
+extraResources:
+  - from: build/icon.ico
+    to: icon.ico
+  - from: build/icon.png
+    to: icon.png
+  - from: resources/win/ZiliSelection.exe
+    to: native/ZiliSelection.exe
+win:
+  target:
+    - nsis
+  icon: build/icon.ico
+  executableName: Zili
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 字里 Zili
+  uninstallDisplayName: 字里 Zili
+linux:
+  target:
+    - AppImage
+    - deb
+  icon: build/icons
+  executableName: zili
+  category: Utility
+  synopsis: 不遮挡原文的划词词典与语境翻译
+  description: 字里 Zili 是一款离线词库 + 在线释义 + 多语言翻译的桌面划词阅读器。
+  desktop:
+    entry:
+      Name: 字里 Zili
+      Comment: 把语境还给词语
+      Categories: Utility;Education;Office;
+      StartupWMClass: Zili
+deb:
+  packageName: zili-reader
+  maintainer: Zili contributors <zili@users.noreply.github.com>
